@@ -12,6 +12,7 @@
     "dist/",
     "ios/Plugin/",
     "MeecodeCapacitorWebsocket.podspec",
+    "Package.swift",
     "LICENSE"
   ],
   "author": "Meecode <mario.murrent@meecode.at>",

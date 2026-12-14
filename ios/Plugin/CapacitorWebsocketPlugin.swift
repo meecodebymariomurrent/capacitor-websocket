@@ -3,7 +3,16 @@ import Capacitor
 import Starscream
 
 @objc(CapacitorWebsocketPlugin)
-public class CapacitorWebsocketPlugin: CAPPlugin {
+public class CapacitorWebsocketPlugin: CAPPlugin, CAPBridgedPlugin {
+    public let identifier = "CapacitorWebsocketPlugin"
+    public let jsName = "CapacitorWebsocket"
+    public let pluginMethods: [CAPPluginMethod] = [
+        CAPPluginMethod(name: "build", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "applyListeners", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "connect", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "disconnect", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "send", returnType: CAPPluginReturnPromise)
+    ]
     var connections: [String: SocketConnection] = [:]
 
     deinit {
