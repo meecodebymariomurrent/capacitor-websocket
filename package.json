@@ -1,6 +1,6 @@
 {
   "name": "@meecode/capacitor-websocket",
-  "version": "1.0.4",
+  "version": "2.0.0",
   "description": "Basic websocket for capacitor",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",

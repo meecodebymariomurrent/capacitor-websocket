@@ -2,6 +2,23 @@
 
 All notable changes to `@meecode/capacitor-websocket` are documented here.
 
+## [2.0.0] - 2026-12-15
+
+### Changed
+- Updated the plugin for Capacitor 8 and added support for Swift Package Manager on iOS.
+- Updated the peer dependency requirement to Capacitor 8 or newer.
+- Updated the iOS plugin bridge registration to the modern `CAPBridgedPlugin` API.
+
+### Added
+- Added `Package.swift` for Swift Package Manager installation and builds.
+- Added the Cordova dependency required by the Swift Package Manager package setup.
+- Included `Package.swift` in the published npm package.
+
+## [1.0.4] - 2026-11-17
+
+### Changed
+- Updated the package version to 1.0.4.
+
 ## [1.0.3] - 2026-11-17
 
 ### Changed

@@ -33,6 +33,8 @@ npm install @meecode/capacitor-websocket
 npx cap sync
 ```
 
+See the [changelog](CHANGELOG.md) for release details.
+
 ## Usage 
 
 Rather than overriding Capacitor's addListener and notifyListener under the hood, create specific event names to the source they're coming from, separated with a colon and then the event name itself. 
